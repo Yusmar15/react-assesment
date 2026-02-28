@@ -1,0 +1,29 @@
+[
+  {
+    "id": "32",
+    "name": "Jawa Barat",
+    "regencies": [
+      {
+        "id": "3273",
+        "name": "Kota Bandung",
+        "districts": [
+          { "id": "327301", "name": "Coblong" },
+          { "id": "327302", "name": "Lengkong" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "name": "Jawa Tengah",
+    "regencies": [
+      {
+        "id": "3374",
+        "name": "Kota Semarang",
+        "districts": [
+          { "id": "337401", "name": "Tembalang" }
+        ]
+      }
+    ]
+  }
+]
